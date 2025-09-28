@@ -1,0 +1,218 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Poppins:wght@700&display=swap');
+
+*{
+    margin:0;
+    padding: 0;
+box-sizing: border-box;
+scroll-behavior: smooth;
+font-family:poppins,serif;
+}
+body{
+    background-color: #222831;
+}
+    
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 2rem auto;
+    max-width: 1200px;
+}
+.navigator ul{
+    display: flex;
+    list-style-type: none;
+    gap: 2rem;}
+    .navigator a{
+        text-decoration: none;
+        color: #eeeeee;
+    }
+       .navigator a:hover{
+        color: aqua;
+    }
+    hr{
+        opacity: 10%;
+        
+    }
+    .name{color:#eeeeee;
+    
+    font-size: 3rem
+    ;}
+.nsme2{font-size: 4rem
+    ;
+color: #00adb5;}
+    .hero{
+        display: flex;
+        justify-content: space-between;
+         align-items: center;
+         margin: 5rem auto;
+         max-width: 1200px;}
+         .arrow{
+            position: absolute;
+            transform: translateX(-5,5rem)translateY(1,5rem);
+         }
+    .di1{
+        display: flex;
+        flex-direction: column;
+        gap: 0,5rem;
+    }
+    .herobtns{display: flex;
+        gap:1rem;
+    margin-top: 1.5rem;}
+   .Hireme{
+    background-color: aqua;
+    color: #eeeeee;
+    border-radius: 24px;
+    text-decoration: none;
+    padding: 0,5rem 1,5rem;
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.5);
+}
+    .cv{background-color: rgba(57, 62, 70, 0.75);
+        color: #eeeeee;
+        border-radius: 24px;
+        text-decoration: none;
+        padding: 0.5rem 1.5rem;
+        text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.5);
+        display: flex;
+        align-items: center; 
+        gap: 0.5rem; 
+        backdrop-filter: blur(4px);
+
+    }
+    .aboutme{display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin: 5rem auto;
+        max-width: 1200px;
+        gap: 10rem;
+        
+        
+    }
+    .textcontener{display: flex;
+    flex-direction: column;
+    }
+.texttitle{display: flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 2rem;
+}
+
+.aboutname{
+    color:#eeeeee
+}
+.abouttitle{color:#00adb5;
+
+}
+.aboutmepar{
+text-align: justify;
+color:rgb(238, 238, 238, 0.75);
+font-weight: bold;
+font-size: medium;
+}
+.works{
+    background-image: url(assets/assets/svg/background.svg);
+    padding: 10rem 10rem;
+    margin: 5rem 0rem;
+}
+.workscontainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: left;
+    margin: 5rem auto;
+    max-width: 1200px;
+
+}
+.projecttitle{
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    gap:5px;
+    font-size:2rem;
+}
+.works ul{display: flex;
+    flex-wrap: wrap;
+    gap:15px;
+    list-style-type: none;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.works li{
+    border-radius: 16px;
+    background-color: rgba(57, 62, 70, 0.5);
+    backdrop-filter:blur(4px);
+    padding: 1rem 4rem;}
+    .works li img{width: 200px;
+        height: 200px;
+        object-fit: contain;
+        transition: transform 0.2s;
+
+
+    }
+.works li:hover{
+    transform:scale(1.4);
+
+}
+.contactcontainer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    gap: 2rem;
+    margin:2rem auto;
+    max-width: 1200px;
+}
+.contacttitle{   display: flex;
+    align-items: center;
+    justify-content: center;
+gap: 5px;
+margin-bottom: 10px;
+font-size: 2rem;
+}
+
+.contact{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 5rem;
+    gap:20rem;
+}
+.contact h3,.contact a{color:#eeeeee;
+    text-decoration: none;
+
+}
+.emailandphon{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:5px;
+}
+
+.socialmedia{
+    display: flex;
+align-items: center;
+justify-content: center;
+gap:3rem;}
+.socialmedia a{
+        display: flex;
+align-items: center;
+justify-content: center;
+border: radius 50px;
+background-color: rgba(57, 62 ,70, 0.5);
+padding:1rem;
+}
+.socialmedia img{
+    width:24px;
+    height:24px;
+}
+footer{
+    color: #eeeeee;
+    padding: 2rem;
+    text-align: center;
+
+
+    
+
+}
